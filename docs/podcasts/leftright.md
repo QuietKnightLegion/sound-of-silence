@@ -22,13 +22,7 @@ title: '忽左忽右'
 
 ## 怪力乱神特番｜民间斗法、祝由术与新春玄谈
 
-::: tip
-原播放器已失效（2026年12月），暂时没有找到可以公开收听的地址。
-:::
-
-<!-- 失效的播放器，暂时隐藏：
-<iframe src="https://www.listennotes.com/podcasts/忽左忽右/怪力乱神特番民间斗法祝由术与新春玄谈-zMvKGU8Vt5_/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
--->
+<iframe src="https://www.youtube-nocookie.com/embed/QyXDDKy9y8g" title="怪力乱神特番｜民间斗法、祝由术与新春玄谈" style="width: 100%; max-width: 560px; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
 
 ::: details 引文
 怪力乱神系列在23年春节重出江湖，这次做客节目的是老朋友海伯利安。本期节目中，我们不谈子平真诠、梅花易数、大六壬等陌生名词，专聊奇人异事、民间斗法和都市玄谈。
