@@ -18,13 +18,14 @@ title: '展开讲讲'
 目前（2023年11月），这期节目在网易云音乐仍可收听
 :::
 
-::: tip
-原播放器已失效（2026年12月），暂时没有找到可以公开收听的地址。
-:::
+<iframe
+  src="https://audio.com/embed/audio/1783543926171453?theme=light"
+  title="展开讲讲第 47 期「展开讲奖」2022 年度内容大赏"
+  style="display: block; width: 100%; height: 204px; border: 0;"
+  loading="lazy"
+></iframe>
 
-<!-- 失效的播放器，暂时隐藏：
-<iframe src="https://www.listennotes.com/podcasts/展开讲讲/47展开讲奖2022年度内容大赏-YJ8HL0FWdoO/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
--->
+[在 Audio.com 打开音频存档](https://audio.com/quiet-knight/audio/zhankaijiangjiang-47-zhankaijiangjiang-2022nianduneirongdashang)（3 小时 15 分 45 秒）
 
 ::: details 时间轴
 介绍： 2022年度内容（3:24-19:01）
