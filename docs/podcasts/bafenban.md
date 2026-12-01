@@ -17,18 +17,8 @@ title: "八分半"
 ::: tip
 因为《八分半》是收费节目，互联网上的搬运，严格来说算是侵权。想支持节目和道长，目前在 Apple Podcast 上还可以进行付费，不确定是否还有其他付费渠道。
 
-以下仅列出引发封杀的一期和后来的公开通知。
+本站不收录收费单集，以下仅列出节目被下架后公开发布的通知。
 :::
-
-## 70. 人们为什么如此怀念蔡澜
-
-::: tip
-原播放器已失效（2026年12月），暂时没有找到可以公开收听的地址。
-:::
-
-<!-- 失效的播放器，暂时隐藏：
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FuYbkdO0rtI?si=FoKmOycfwOCVOigK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
--->
 
 ## To：《八分半的朋友》
 
