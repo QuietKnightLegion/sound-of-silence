@@ -14,13 +14,7 @@ title: '忽左忽右'
 
 ## 287 暴烈的转型：早期苏区如何「锻造组织」？
 
-::: tip
-原播放器已失效（2026年12月），暂时没有找到可以公开收听的地址。
-:::
-
-<!-- 失效的播放器，暂时隐藏：
-<iframe src="https://www.listennotes.com/podcasts/忽左忽右/287-暴烈的转型早期苏区如何锻造组织-l-HF_P4u7GJ/embed/" height="170px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
--->
+<iframe src="https://www.youtube-nocookie.com/embed/dPdClpYPIDA" title="287 暴烈的转型：早期苏区如何「锻造组织」？" style="width: 100%; max-width: 560px; aspect-ratio: 16 / 9; border: 0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
 
 ::: details 引文
 中国近现代政治史纷繁复杂。回到上世纪初，如何在一个破碎乃至崩溃的社会与国家中建立新秩序，不仅众口难调，更是催生出了截然不同的政治道路。组织的成长过程开启了现代中国的历史出口，也与未来的政治制度与文化有着密不可分的联系。“铁的意志”是怎么诞生的？如何理解不同武装力量的逻辑差异？为什么多条路径最终收束到了农村？欢迎收听北京大学马克思主义学院张永老师的精彩分享！
