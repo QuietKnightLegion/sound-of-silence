@@ -20,4 +20,10 @@ title: '翻转电台'
 
 ## 世界苦茶12月14日新聞
 
+::: tip
+原播放器已失效（2026年12月），暂时没有找到可以公开收听的地址。
+:::
+
+<!-- 失效的播放器，暂时隐藏：
 <iframe src="https://www.listennotes.com/podcasts/世界苦茶world-bitter-tea/世界苦茶12月14日新聞-泰國將合法化同婚-kAUSq3x2ufs/embed/" height="180px" width="100%" style="width: 1px; min-width: 100%;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+-->

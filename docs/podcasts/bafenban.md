@@ -22,7 +22,13 @@ title: "八分半"
 
 ## 70. 人们为什么如此怀念蔡澜
 
+::: tip
+原播放器已失效（2026年12月），暂时没有找到可以公开收听的地址。
+:::
+
+<!-- 失效的播放器，暂时隐藏：
 <iframe width="560" height="315" src="https://www.youtube.com/embed/FuYbkdO0rtI?si=FoKmOycfwOCVOigK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+-->
 
 ## To：《八分半的朋友》
 
