@@ -4,7 +4,7 @@ title: "八分半"
 
 # {{ $frontmatter.title }}
 
-[Apple Podcasts](https://podcasts.apple.com/us/podcast/%E5%85%AB%E5%88%86%E5%8D%8A/id1751418168) | [YouTube](https://www.youtube.com/@8fenban/shorts)
+[YouTube](https://www.youtube.com/@8fenban) | [Apple Podcasts（第一季）](https://podcasts.apple.com/us/podcast/id1751418168)
 
 ::: info
 《八分半》为梁文道在播客《八分》后推出的付费节目，在2025年7月底被喜马拉雅下架，小红书、B站帐号被清空。8月20日，《八分半》在小宇宙发通知，称由于“技术原因”，节目无法在小宇宙更新，随后小宇宙也完全清除了《八分半》的所有内容，并且无法用“八分半”进行搜索。
@@ -15,7 +15,9 @@ title: "八分半"
 :::
 
 ::: tip
-因为《八分半》是收费节目，互联网上的搬运，严格来说算是侵权。想支持节目和道长，目前在 Apple Podcast 上还可以进行付费，不确定是否还有其他付费渠道。
+因为《八分半》是收费节目，互联网上的搬运，严格来说算是侵权。
+
+第一季在2025年12月完结，第二季从2025年12月31日开始每周更新。节目方公布的官方渠道是小鹅通、YouTube 和海外区的 Apple Podcasts。在 [YouTube](https://www.youtube.com/@8fenban) 加入频道会员，可以收听第二季的全部节目（截至2026年12月）。
 
 本站不收录收费单集，以下仅列出节目被下架后公开发布的通知。
 :::
