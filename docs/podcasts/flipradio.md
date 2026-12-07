@@ -4,7 +4,9 @@ title: '翻转电台'
 
 # {{ $frontmatter.title }}
 
-翻转电台是李厚辰创办的中文播客，早期以哲学和社会议题为主。节目方曾公告网易云音乐账号一度被冻结，当时 Apple 播客也需要用非中国区账号刷新节目。小宇宙目前仍保留节目页。 [节目方公告](https://t.me/s/flipradio?before=15) · [小宇宙](https://www.xiaoyuzhoufm.com/podcast/5e4ff468418a84a046973375)
+翻转电台是李厚辰创办的中文播客，早期以哲学和社会议题为主。节目方曾公告网易云音乐账号一度被冻结，当时 Apple 播客也需要用非中国区账号刷新节目。 [节目方公告](https://t.me/s/flipradio?before=15)
+
+2026年12月，节目在小宇宙的[节目页](https://www.xiaoyuzhoufm.com/podcast/5e4ff468418a84a046973375)已无法打开，整档节目从小宇宙消失。具体时间和原因不明。
 
 ## 后续发展
 
