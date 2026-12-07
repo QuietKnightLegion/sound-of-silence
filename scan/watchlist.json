@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "leftright",
+    "name": "忽左忽右",
+    "xyz_pid": "5e4ee557418a84a0466737b7",
+    "rss": "https://feed.xyzfm.space/cv4bkgpuglwp"
+  },
+  {
+    "slug": "stovol",
+    "name": "随机波动StochasticVolatility",
+    "xyz_pid": "5e7cc741418a84a046b0c2bd",
+    "rss": "https://feeds.fireside.fm/stovol/rss"
+  },
+  {
+    "slug": "zhankaijiangjiang",
+    "name": "展开讲讲",
+    "xyz_pid": "5e280faa418a84a0461f9bfb",
+    "rss": "https://www.ximalaya.com/album/24672021.xml"
+  },
+  {
+    "slug": "wonderers",
+    "name": "问题青年",
+    "xyz_pid": "6049a089b875ad149b233c55",
+    "rss": "https://www.ximalaya.com/album/47129647.xml"
+  },
+  {
+    "slug": "steve",
+    "name": "史蒂夫说",
+    "xyz_pid": "64379296ff8a107611a67208",
+    "rss": "http://steveshuo.com/rss"
+  },
+  {
+    "slug": "bukelilun",
+    "name": "不可理论",
+    "xyz_pid": "5e280faa418a84a0461f9bfe",
+    "rss": "https://bukelilun.com/feed/audio.xml"
+  },
+  {
+    "slug": "tarkochonsky",
+    "name": "塔可冲司机",
+    "xyz_pid": "5eb2bc69418a84a0468aec78",
+    "rss": ""
+  },
+  {
+    "slug": "shicha",
+    "name": "时差 in-betweenness",
+    "xyz_pid": "5eef4063418a84a0466f2e89",
+    "rss": "https://rss.buzzsprout.com/1171871.rss"
+  },
+  {
+    "slug": "sisfreeway",
+    "name": "西西弗高速",
+    "xyz_pid": "665c17db078f60650296f455",
+    "rss": "https://feed.xyzfm.space/76evp7fxkeu8"
+  }
+]
