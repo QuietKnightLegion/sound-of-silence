@@ -42,7 +42,6 @@ export default defineConfig({
           { text: '已排除', link: '/rejected' },
           { text: '分享', link: '/share' },
           { text: '协作编辑', link: '/collaborate' },
-          // { text: '捐赠', link: '/donate' }
         ]
       }
     ],
