@@ -5,7 +5,7 @@ title: '剩余价值SurplusValue'
 
 # {{ $frontmatter.title }}
 
-[Spotify](https://open.spotify.com/show/3DL8GpdV3ql3ty6Fn8MYRA) | [Google Podcasts](https://podcasts.google.com/search/%E5%89%A9%E4%BD%99%E4%BB%B7%E5%80%BCSurplusValue)
+[Spotify](https://open.spotify.com/show/3DL8GpdV3ql3ty6Fn8MYRA)
 
 随机波动：[RSS](https://www.stovol.club/rss) | [官方网站](https://www.stovol.club/)
 

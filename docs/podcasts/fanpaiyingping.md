@@ -5,9 +5,9 @@ title: '反派影评'
 
 # {{ $frontmatter.title }}
 
-[Spotify](https://open.spotify.com/show/0ZiSM4Gd3dlndfW2EbOvZI) | [Google Podcast](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy80YTRkZjc3MC9wb2RjYXN0L3Jzcw==) | [Apple Podcasts](https://podcasts.apple.com/cn/podcast/%E5%8F%8D%E6%B4%BE%E5%BD%B1%E8%AF%84/id1113439316)
+[Spotify](https://open.spotify.com/show/0ZiSM4Gd3dlndfW2EbOvZI) | [Apple Podcasts](https://podcasts.apple.com/cn/podcast/%E5%8F%8D%E6%B4%BE%E5%BD%B1%E8%AF%84/id1113439316)
 
-[爱发电](https://afdian.net/a/AManforAllSeasons)
+[爱发电](https://afdian.com/a/AManforAllSeasons)
 
 ::: info
 该播客在国内平台基本被封杀，只有部分2020年之前的旧节目仍存在于喜马拉雅、网易云音乐等平台。

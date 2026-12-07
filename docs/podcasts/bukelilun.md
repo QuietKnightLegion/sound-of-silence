@@ -4,7 +4,7 @@ title: "不可理论"
 
 # {{ $frontmatter.title }}
 
-[Spotify](https://open.spotify.com/show/056mCDC2fz4hyiivuhHAPy) | [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9idWtlbGlsdW4uY29tL2ZlZWQueG1s) | [Apple Podcasts](https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%8F%AF%E7%90%86%E8%AE%BA/id1413097540)
+[Spotify](https://open.spotify.com/show/056mCDC2fz4hyiivuhHAPy) | [Apple Podcasts](https://podcasts.apple.com/cn/podcast/%E4%B8%8D%E5%8F%AF%E7%90%86%E8%AE%BA/id1413097540)
 
 [网站](https://bukelilun.com/) 
 
