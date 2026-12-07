@@ -134,3 +134,8 @@ docs/.vitepress/cache
 
 # Scan workflow working data (unverified leads, never publish)
 .scan/
+
+# Agent skill links point into a local path; local agent settings
+.agents/skills/
+.claude/skills/
+.claude/settings.local.json
