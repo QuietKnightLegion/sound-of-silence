@@ -2,6 +2,10 @@
 
 网站记录因内容被中国大陆平台删除的中文播客，用 VitePress 构建，源文件在 `docs/`。仓库是公开的。
 
+## 沟通
+
+- 所有 agent 都用中文和用户沟通，包括回复、提问、汇报和委派给子 agent 的任务说明。代码、命令、文件名和提交信息照常用英文。
+
 ## Git
 
 - 只用仓库本地配置的 Quiet Knight 身份提交。提交前确认 `git config user.name` 是 Quiet Knight，不传 `--author`，不加共同作者或其他署名行。
