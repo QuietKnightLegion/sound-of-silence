@@ -12,4 +12,10 @@ title: '翻转电台'
 
 - **世界苦茶（FearNation）** 于 2023 年开始做新闻综述，后来扩展到每日新闻邮件和 YouTube 时事评论，包括「透明茶室」。 [周年回顾](https://www.youtube.com/watch?v=UikG8HQ8W70) · [项目网站](https://fearnation.club/about/)
 - **翻转苦茶**是 2026 年推出的 iOS 和 Android 应用，按系列整理翻转电台的旧节目，也收录解读国际智库报告的「听智库」。 [项目网站](https://flipradio.club/) · [App Store](https://apps.apple.com/tw/app/id6828913785)
-- 李厚辰还参与主持时事对谈节目「三个水枪手」，并通过独立智库 DeepContext China 发表有关中国政治经济的研究。 [主创介绍](https://chinacontext.org/about)
+- 李厚辰还参与主持时事对谈节目「三个水枪手」。
+- **DeepContext China** 是2025年起运作的独立智库，研究中国宏观经济、官员人事网络、中国 AI 与社会思潮，李厚辰在团队之列。 [网站](https://chinacontext.org/) · [团队介绍](https://chinacontext.org/about)
+  - **组织部广场**：追踪2026年以来中共干部的任职、被查、处分等人事变动，以及官员之间的共事网络。 [ccporg.org](https://ccporg.org/)
+  - **中国草根理论云**（抖音草根思潮）：整理抖音上的草根理论和社会思潮。 [chinagrassroot.com](https://chinagrassroot.com/)
+  - **续命指数**（MCE Index）：研究中国经济的可持续性。 [xumingzhishu.com](https://xumingzhishu.com/)
+  - **中国 AI 治理偏见研究**（CAIBias）：测试中国 AI 模型在涉台等问题上的治理偏见。 [caibias.com](https://caibias.com/)
+  - **台湾在中国社交媒体**：研究中国社交媒体上关于台湾的讨论。 [straitvoices.com](https://straitvoices.com/)
