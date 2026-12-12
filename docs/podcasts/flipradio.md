@@ -8,6 +8,8 @@ title: '翻转电台'
 
 2026年12月，节目在小宇宙的[节目页](https://www.xiaoyuzhoufm.com/podcast/5e4ff468418a84a046973375)已无法打开，整档节目从小宇宙消失。具体时间和原因不明。
 
+2026年12月12日，李厚辰在 X 上[发帖](https://x.com/Ansel_Flipradio/status/2131400532413587953)说，他刚发现自己的微信、豆瓣、微博账号“全炸了”，并认为“看来确实提级管理了”。帖子没有提到账号出问题的具体时间和原因，也没有提到小宇宙。
+
 ## 后续发展
 
 - **世界苦茶（FearNation）** 于 2023 年开始做新闻综述，后来扩展到每日新闻邮件和 YouTube 时事评论，包括「透明茶室」。 [周年回顾](https://www.youtube.com/watch?v=UikG8HQ8W70) · [项目网站](https://fearnation.club/about/)
